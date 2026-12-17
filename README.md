@@ -19,7 +19,7 @@ Repositorio de documentación, configuraciones y dashboards de la **Práctica fi
 2. [Monitorización del servidor de Sevilla](#2--monitorización-del-servidor-de-sevilla)
 3. [Monitorización del servidor web de Hanói](#3--monitorización-del-servidor-web-de-hanói)
 4. [Monitorización del servidor MariaDB de Londres](#4--monitorización-del-servidor-mariadb-de-londres)
-5. [Monitorización del firewall OPNsense de Roma](#5--monitorización-del-firewall-opnsense-de-roma)
+5. [Monitorización del firewall pfSense/OPNsense de Roma](#5--monitorización-del-firewall-pfsenseopnsense-de-roma)
 6. [Configuración de alertas (Telegram)](#6--configuración-de-alertas-telegram)
 
 ---
@@ -206,7 +206,7 @@ Monitorizacion-Servicios/
 
 ---
 
-## 5.- Monitorización del firewall OPNsense de Roma
+## 5.- Monitorización del firewall pfSense/OPNsense de Roma
 
 ### Ficha técnica
 
