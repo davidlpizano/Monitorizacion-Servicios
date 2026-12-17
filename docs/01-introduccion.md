@@ -29,29 +29,7 @@
 | **`londres`** | Londres (Reino Unido) | Contenedor Proxmox (Debian 13) | `172.26.2.114` | Base de datos **MariaDB** | `node_exporter` (`:9100`), `prometheus-mysqld-exporter` (`:9104`) |
 | **`roma`** | Roma (Italia) | Contenedor Proxmox | `172.26.2.214` | Firewall **OPNsense** | `os-node-exporter` (`:9100`) o `snmp_exporter` (`:9116`) |
 
-```mermaid
-flowchart LR
-    subgraph PROXMOX["Infraestructura Proxmox"]
-        direction TB
-        H["hanoi — Apache2<br/>172.26.2.64<br/>:9100 · :9117"]
-        L["londres — MariaDB<br/>172.26.2.114<br/>:9100 · :9104"]
-        R["roma — OPNsense<br/>172.26.2.214<br/>:9100 / :9116"]
-    end
-
-    subgraph SEVILLA["Sevilla — Servidor Central"]
-        direction TB
-        NE["node_exporter<br/>:9100"]
-        PROM["Prometheus<br/>:9090"]
-        GRAF["Grafana<br/>:3000<br/>5 Dashboards"]
-        NE --> PROM
-        PROM --> GRAF
-    end
-
-    H -- "scrape HTTP" --> PROM
-    L -- "scrape HTTP" --> PROM
-    R -- "scrape HTTP / SNMP" --> PROM
-    GRAF -- "Alerting (Contact Point)" --> TG["Telegram Bot<br/>Alertas y recuperación"]
-```
+![Arquitectura de monitorización — DevOps RC, S.A.](../img/arquitectura-infraestructura.svg)
 
 ---
 

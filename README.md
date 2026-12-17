@@ -28,31 +28,9 @@ Cada apartado del proyecto está organizado en su propio documento dentro de [`d
 
 ---
 
-## Resumen de infraestructura
+## Arquitectura de infraestructura
 
-```mermaid
-flowchart LR
-    subgraph PROXMOX["Infraestructura Proxmox"]
-        direction TB
-        H["hanoi — Apache2<br/>172.26.2.64<br/>:9100 · :9117"]
-        L["londres — MariaDB<br/>172.26.2.114<br/>:9100 · :9104"]
-        R["roma — OPNsense<br/>172.26.2.214<br/>:9100 / :9116"]
-    end
-
-    subgraph SEVILLA["Sevilla — Servidor Central"]
-        direction TB
-        NE["node_exporter<br/>:9100"]
-        PROM["Prometheus<br/>:9090"]
-        GRAF["Grafana<br/>:3000<br/>5 Dashboards"]
-        NE --> PROM
-        PROM --> GRAF
-    end
-
-    H -- "scrape HTTP" --> PROM
-    L -- "scrape HTTP" --> PROM
-    R -- "scrape HTTP / SNMP" --> PROM
-    GRAF -- "Alerting" --> TG["Telegram Bot<br/>Alertas y recuperación"]
-```
+![Arquitectura de monitorización — DevOps RC, S.A.](img/arquitectura-infraestructura.svg)
 
 ---
 
