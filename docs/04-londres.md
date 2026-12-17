@@ -47,16 +47,20 @@ Panel de monitorización de MariaDB en `londres` (`172.26.2.114`) mostrando esta
 
 ---
 
-## Prueba de carga concurrente
+## Prueba de carga concurrente y análisis en Grafana
 
-### 1. Estado inicial
-*(Pendiente de añadir captura en `../img/londres/` con métricas en reposo).*
+En la captura del dashboard [`3. Londres - Base de Datos MariaDB`](../img/londres/dashboard-londres.jpeg) queda reflejado el comportamiento del servidor MariaDB (`172.26.2.114`) durante la ejecución de consultas simultáneas:
 
-### 2. Consultas y conexiones simultáneas
-*(Pendiente de documentar el comando de carga concurrente y captura del pico en Grafana).*
+### 1. Estado inicial (reposo)
+- Entre las **09:54 y las 10:07**, MariaDB opera con una carga base constante de ~**1.91 qps**, **1 conexión activa**, tráfico recibido de **254 B/s** de media y enviado de **9.75 kB/s**.
 
-### 3. Recuperación posterior
-*(Pendiente de añadir captura y análisis tras finalizar la carga).*
+### 2. Pico durante la prueba de carga
+- Al lanzar la batería de consultas concurrentes (~**10:07–10:08**), se registra un incremento claro en las métricas de actividad:
+  - **Consultas por segundo (QPS):** se multiplican casi por cuatro, pasando de **1.91 qps** a un pico de **7.38 qps**.
+  - **Tráfico de red MariaDB:** el tráfico recibido salta de ~254 B/s hasta **5.23 kB/s** y el enviado alcanza un máximo de **11.8 kB/s**.
+
+### 3. Recuperación y disponibilidad
+- En el [Dashboard 5 — Resumen Global](../img/global/dashboard-global.jpeg) se verifica la vuelta a valores normales (**1.80 qps**), manteniendo el servicio **`ACTIVO`** en todo momento (`mysql_up == 1`, *uptime* continuo de **56.0 mins** sin interrupciones).
 
 ---
 

@@ -44,16 +44,22 @@ Panel de monitorización del servidor central con estado del nodo (`ACTIVO`), po
 
 ---
 
-## Prueba de carga (`stress-ng`)
+## Prueba de carga y análisis en Grafana
 
-### 1. Estado inicial
-*(Pendiente de añadir captura en `../img/sevilla/` mostrando el consumo base en reposo).*
+En la captura del dashboard [`1. Local - Sistema`](../img/sevilla/dashboard-sevilla.jpeg) se aprecia claramente el comportamiento del servidor central ante la prueba de carga:
+
+### 1. Estado inicial (reposo)
+- Entre las **09:49 y las 10:02**, el servidor mantiene un consumo estable con una media de **5.80 GiB de RAM usada** (~**9.14 GiB disponibles**), tráfico de red reducido en `eno1` (media de **62.9 kB/s** de descarga y **253 kB/s** de subida) y actividad de disco moderada en `nvme0n1` (**12.6 kB/s** de media).
 
 ### 2. Pico durante la prueba
-*(Pendiente de documentar el comando `stress-ng` ejecutado y añadir captura del aumento de CPU y RAM en Grafana).*
+- A partir de las **10:03**, al lanzar la carga controlada sobre el equipo local, las métricas reflejan el incremento de forma inmediata:
+  - **Memoria RAM usada:** asciende hasta **7.84 GiB** (reduciendo la memoria disponible de **9.49 GiB** a **7.10 GiB**, **47.5 %** libre).
+  - **Carga media del sistema:** sube a **2.34** (1 min) frente a **1.40** (5 min).
+  - **Tráfico de red (`eno1`):** pico de **3.44 MB/s** en descarga (Rx) y **724 kB/s** en subida (Tx).
+  - **Actividad de disco (`nvme0n1`):** pico de lectura de **226 kB/s** (y hasta **1.61 MB/s** en el resumen global).
 
 ### 3. Recuperación posterior
-*(Pendiente de añadir captura tras finalizar la prueba y análisis de la vuelta a valores normales).*
+- Al detener la prueba, los indicadores vuelven progresivamente a su rango habitual: en el [Dashboard 5 — Resumen Global](../img/global/dashboard-global.jpeg) la memoria RAM libre se recupera hasta el **56.7 %** y el servidor mantiene estado **`ACTIVO`** en todo momento sin pérdida de disponibilidad.
 
 ---
 

@@ -47,16 +47,21 @@ Panel de monitorización de Apache2 en `hanoi` (`172.26.2.64`) mostrando estado 
 
 ---
 
-## Prueba de estrés web
+## Prueba de estrés web y análisis en Grafana
 
-### 1. Estado inicial
-*(Pendiente de añadir captura en `../img/hanoi/` mostrando el tráfico base).*
+En la captura del dashboard [`2. Hanoi - Servidor Web Apache2`](../img/hanoi/dashboard-hanoi.jpeg) se observa la respuesta del servidor web `hanoi` (`172.26.2.64`) frente a una ráfaga controlada de peticiones HTTP:
 
-### 2. Generación de carga HTTP
-*(Pendiente de documentar la herramienta/comando de estrés web utilizado y captura del pico en Grafana).*
+### 1. Estado inicial (reposo)
+- Entre las **09:50 y las 10:02**, Apache2 permanece estable en reposo con ~**0 req/s**, tráfico saliente cercano a **0 B/s** y una línea base de ~**50 workers** inactivos listos para atender conexiones.
 
-### 3. Recuperación posterior
-*(Pendiente de añadir captura y análisis tras detener la prueba de carga).*
+### 2. Pico durante la prueba de estrés HTTP
+- Al iniciar la generación masiva de peticiones web (~**10:02–10:03**), las gráficas muestran un salto vertical inmediato:
+  - **Peticiones HTTP por segundo:** pasan de ~0 a un pico de **273 req/s** (media del periodo **9.24 req/s**).
+  - **Ancho de banda saliente:** se dispara hasta **2.97 MB/s** (media **98.5 kB/s**).
+  - **Workers de Apache2:** escalan dinámicamente hasta cerca de **100 workers** para absorber la concurrencia y se estabilizan en ~75 mientras se atienden las solicitudes.
+
+### 3. Recuperación y disponibilidad
+- Durante toda la prueba el servicio mantiene el estado **`ACTIVO`** (`apache_up == 1`, *uptime* continuo de **54.4 mins** sin reinicios ni caídas), confirmando que el servidor web absorbe la carga y normaliza los workers al cesar las peticiones.
 
 ---
 
