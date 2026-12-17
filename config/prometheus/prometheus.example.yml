@@ -1,0 +1,76 @@
+# Plantilla de referencia de Prometheus para DevOps RC, S.A.
+# Copiar a prometheus.yml y ajustar según la configuración final de Sevilla.
+
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  # 1. Sevilla (Servidor central local)
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+        labels:
+          host: "sevilla"
+          role: "monitoring-server"
+
+  - job_name: "sevilla-node"
+    static_configs:
+      - targets: ["localhost:9100"]
+        labels:
+          host: "sevilla"
+          role: "monitoring-server"
+
+  # 2. Hanói (Contenedor Proxmox - Apache2)
+  - job_name: "hanoi-node"
+    static_configs:
+      - targets: ["172.26.2.64:9100"]
+        labels:
+          host: "hanoi"
+          role: "web-apache2"
+
+  - job_name: "hanoi-apache"
+    static_configs:
+      - targets: ["172.26.2.64:9117"]
+        labels:
+          host: "hanoi"
+          role: "web-apache2"
+
+  # 3. Londres (Contenedor Proxmox - MariaDB)
+  - job_name: "londres-node"
+    static_configs:
+      - targets: ["172.26.2.114:9100"]
+        labels:
+          host: "londres"
+          role: "database-mariadb"
+
+  - job_name: "londres-mariadb"
+    static_configs:
+      - targets: ["172.26.2.114:9104"]
+        labels:
+          host: "londres"
+          role: "database-mariadb"
+
+  # 4. Roma (Contenedor Proxmox - OPNsense)
+  # Opción A: Plugin os-node-exporter (:9100)
+  - job_name: "roma-opnsense"
+    static_configs:
+      - targets: ["172.26.2.214:9100"]
+        labels:
+          host: "roma"
+          role: "firewall-opnsense"
+
+  # Opción B (alternativa si se usa SNMP): descomentar y ajustar snmp_exporter (:9116)
+  # - job_name: "roma-snmp"
+  #   static_configs:
+  #     - targets: ["172.26.2.214"]
+  #   metrics_path: /snmp
+  #   params:
+  #     module: [if_mib]
+  #   relabel_configs:
+  #     - source_labels: [__address__]
+  #       target_label: __param_target
+  #     - source_labels: [__param_target]
+  #       target_label: instance
+  #     - target_label: __address__
+  #       replacement: localhost:9116
