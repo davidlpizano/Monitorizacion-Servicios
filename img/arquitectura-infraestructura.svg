@@ -1,224 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 740" width="1280" height="740">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460">
   <defs>
-    <!-- Background gradient -->
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b101b"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-
-    <!-- Subtle grid pattern -->
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" opacity="0.55"/>
-    </pattern>
-
-    <!-- Card shadow -->
-    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
-    </filter>
-
-    <!-- Arrow markers -->
-    <marker id="arrowProm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f97316"/>
-    </marker>
-    <marker id="arrowGraf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
-    </marker>
-    <marker id="arrowTg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
-    </marker>
-    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#333333"/>
     </marker>
   </defs>
 
-  <!-- Canvas background -->
-  <rect width="1280" height="740" rx="18" fill="url(#bgGrad)"/>
-  <rect width="1280" height="740" rx="18" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1278" height="738" rx="17" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <!-- Fondo blanco simple -->
+  <rect width="900" height="460" fill="#ffffff"/>
 
-  <!-- Header -->
-  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, sans-serif">
-    <rect x="36" y="26" width="8" height="46" rx="4" fill="#f97316"/>
-    <text x="58" y="48" fill="#f8fafc" font-size="22" font-weight="700" letter-spacing="0.5">
-      ARQUITECTURA DE MONITORIZACIÓN — DEVOPS RC, S.A.
-    </text>
-    <text x="58" y="70" fill="#94a3b8" font-size="13.5" font-weight="400">
-      Centralización en Sevilla (Prometheus + Grafana) · Contenedores remotos en Proxmox (172.26.2.0/24) · Alertas en Telegram
-    </text>
-    <rect x="1062" y="34" width="182" height="30" rx="15" fill="#1e293b" stroke="#334155" stroke-width="1"/>
-    <circle cx="1080" cy="49" r="5" fill="#22c55e"/>
-    <text x="1094" y="54" fill="#e2e8f0" font-size="12" font-weight="600">4 Nodos · 5 Dashboards</text>
-  </g>
-
-  <!-- ==================== LEFT ZONE: SEVILLA (CENTRAL SERVER) ==================== -->
-  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, sans-serif">
-    <rect x="36" y="100" width="530" height="430" rx="16" fill="#0f172a" stroke="#f97316" stroke-width="1.8" stroke-dasharray="7 5" filter="url(#shadow)"/>
-    <rect x="56" y="88" width="278" height="26" rx="13" fill="#f97316"/>
-    <text x="195" y="105" fill="#0b101b" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="0.7">
-      SEDE CENTRAL · SEVILLA (LOCAL)
+  <g font-family="Arial, Helvetica, sans-serif" fill="#222222">
+    <!-- Titulo -->
+    <text x="450" y="36" font-size="18" font-weight="bold" text-anchor="middle">
+      Esquema de infraestructura — DevOps RC, S.A.
     </text>
 
-    <!-- Node Exporter (Sevilla) -->
-    <rect x="64" y="142" width="208" height="118" rx="12" fill="#162032" stroke="#34d399" stroke-width="1.5" filter="url(#shadow)"/>
-    <rect x="64" y="142" width="208" height="30" rx="12" fill="#064e3b"/>
-    <rect x="64" y="160" width="208" height="12" fill="#064e3b"/>
-    <text x="80" y="162" fill="#6ee7b7" font-size="12.5" font-weight="700">Node Exporter</text>
-    <rect x="206" y="148" width="54" height="19" rx="9" fill="#022c22"/>
-    <text x="233" y="161" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">:9100</text>
-    <text x="80" y="194" fill="#e2e8f0" font-size="12" font-weight="600">Métricas locales</text>
-    <text x="80" y="214" fill="#94a3b8" font-size="11.5">• CPU %, RAM usada/libre</text>
-    <text x="80" y="232" fill="#94a3b8" font-size="11.5">• Disco % y tráfico de red</text>
-    <text x="80" y="250" fill="#94a3b8" font-size="11.5">• Prueba: stress-ng</text>
+    <!-- Caja Sevilla -->
+    <rect x="60" y="90" width="250" height="190" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="185" y="118" font-size="15" font-weight="bold" text-anchor="middle">Sevilla (Servidor central)</text>
 
-    <!-- Prometheus (Sevilla) -->
-    <rect x="318" y="142" width="222" height="156" rx="12" fill="#1e1b2e" stroke="#e6522c" stroke-width="2" filter="url(#shadow)"/>
-    <rect x="318" y="142" width="222" height="32" rx="12" fill="#7c2d12"/>
-    <rect x="318" y="162" width="222" height="12" fill="#7c2d12"/>
-    <text x="334" y="163" fill="#fed7aa" font-size="13.5" font-weight="800">Prometheus</text>
-    <rect x="472" y="149" width="56" height="19" rx="9" fill="#431407"/>
-    <text x="500" y="162" fill="#fb923c" font-size="11" font-weight="700" text-anchor="middle">:9090</text>
-    <text x="334" y="196" fill="#f8fafc" font-size="12" font-weight="600">Motor TSDB &amp; Scraper</text>
-    <text x="334" y="216" fill="#cbd5e1" font-size="11.5">• Scrape cada 15s (HTTP)</text>
-    <text x="334" y="234" fill="#cbd5e1" font-size="11.5">• Jobs: sevilla, hanoi,</text>
-    <text x="344" y="250" fill="#cbd5e1" font-size="11.5">londres y roma</text>
-    <text x="334" y="270" fill="#fb923c" font-size="11.5" font-weight="600">• Métrica global: up == 1/0</text>
-    <text x="334" y="286" fill="#94a3b8" font-size="11">config: prometheus.yml</text>
+    <rect x="85" y="135" width="200" height="34" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+    <text x="185" y="157" font-size="13" text-anchor="middle">Prometheus (:9090)</text>
 
-    <!-- Grafana (Sevilla) -->
-    <rect x="64" y="346" width="476" height="158" rx="12" fill="#1e1c26" stroke="#f59e0b" stroke-width="1.8" filter="url(#shadow)"/>
-    <rect x="64" y="346" width="476" height="32" rx="12" fill="#78350f"/>
-    <rect x="64" y="366" width="476" height="12" fill="#78350f"/>
-    <text x="82" y="367" fill="#fef3c7" font-size="13.5" font-weight="800">Grafana — Visualización y Alerting</text>
-    <rect x="470" y="353" width="56" height="19" rx="9" fill="#451a03"/>
-    <text x="498" y="366" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">:3000</text>
+    <rect x="85" y="180" width="200" height="34" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+    <text x="185" y="202" font-size="13" text-anchor="middle">Grafana (:3000)</text>
 
-    <!-- 5 Dashboard pills inside Grafana -->
-    <text x="82" y="400" fill="#e2e8f0" font-size="12" font-weight="600">5 Dashboards configurados (Datasource: Prometheus)</text>
-    <rect x="82" y="412" width="138" height="32" rx="7" fill="#292524" stroke="#44403c"/>
-    <text x="151" y="432" fill="#fde68a" font-size="11.5" font-weight="600" text-anchor="middle">D1 · Sevilla (Local)</text>
+    <rect x="85" y="225" width="200" height="34" rx="4" fill="#ffffff" stroke="#999999" stroke-width="1.2"/>
+    <text x="185" y="247" font-size="13" text-anchor="middle">Node Exporter (:9100)</text>
 
-    <rect x="232" y="412" width="142" height="32" rx="7" fill="#292524" stroke="#44403c"/>
-    <text x="303" y="432" fill="#fca5a5" font-size="11.5" font-weight="600" text-anchor="middle">D2 · Hanói (Apache2)</text>
+    <!-- Caja Telegram -->
+    <rect x="95" y="345" width="180" height="65" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <text x="185" y="373" font-size="14" font-weight="bold" text-anchor="middle">Telegram</text>
+    <text x="185" y="394" font-size="12" fill="#444444" text-anchor="middle">Alertas y recuperación</text>
 
-    <rect x="386" y="412" width="138" height="32" rx="7" fill="#292524" stroke="#44403c"/>
-    <text x="455" y="432" fill="#67e8f9" font-size="11.5" font-weight="600" text-anchor="middle">D3 · Londres (MariaDB)</text>
+    <!-- Flecha Sevilla -> Telegram -->
+    <line x1="185" y1="280" x2="185" y2="340" stroke="#333333" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="195" y="316" font-size="11" fill="#555555">Alertas</text>
 
-    <rect x="82" y="454" width="176" height="32" rx="7" fill="#292524" stroke="#44403c"/>
-    <text x="170" y="474" fill="#fdba74" font-size="11.5" font-weight="600" text-anchor="middle">D4 · Roma (OPNsense)</text>
+    <!-- Contenedor Proxmox -->
+    <rect x="520" y="70" width="320" height="350" rx="6" fill="#f9fafb" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="680" y="95" font-size="14" font-weight="bold" text-anchor="middle">Proxmox</text>
 
-    <rect x="270" y="454" width="254" height="32" rx="7" fill="#312e81" stroke="#6366f1"/>
-    <text x="397" y="474" fill="#e0e7ff" font-size="11.5" font-weight="700" text-anchor="middle">D5 · Resumen Global (UP/DOWN)</text>
+    <!-- Hanoi -->
+    <rect x="550" y="115" width="260" height="80" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+    <text x="680" y="140" font-size="14" font-weight="bold" text-anchor="middle">Hanói — Apache2</text>
+    <text x="680" y="160" font-size="12" text-anchor="middle">IP: 172.26.2.64</text>
+    <text x="680" y="179" font-size="11" fill="#555555" text-anchor="middle">node_exporter (:9100) · apache (:9117)</text>
 
-    <!-- Internal arrows inside Sevilla -->
-    <!-- Node Exporter -> Prometheus -->
-    <line x1="272" y1="201" x2="314" y2="201" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
-    <!-- Prometheus -> Grafana -->
-    <path d="M 429 298 L 429 342" fill="none" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrowGraf)"/>
-    <rect x="364" y="309" width="130" height="20" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="1"/>
-    <text x="429" y="323" fill="#fde68a" font-size="10.5" font-weight="700" text-anchor="middle">PromQL (HTTP :9090)</text>
-  </g>
+    <!-- Londres -->
+    <rect x="550" y="215" width="260" height="80" rx="6" fill="#ecfeff" stroke="#0891b2" stroke-width="1.8"/>
+    <text x="680" y="240" font-size="14" font-weight="bold" text-anchor="middle">Londres — MariaDB</text>
+    <text x="680" y="260" font-size="12" text-anchor="middle">IP: 172.26.2.114</text>
+    <text x="680" y="279" font-size="11" fill="#555555" text-anchor="middle">node_exporter (:9100) · mysqld (:9104)</text>
 
-  <!-- ==================== BOTTOM LEFT: TELEGRAM ALERTS ==================== -->
-  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, sans-serif">
-    <rect x="36" y="574" width="530" height="92" rx="14" fill="#0c1e2e" stroke="#38bdf8" stroke-width="1.8" filter="url(#shadow)"/>
-    <rect x="54" y="592" width="54" height="54" rx="27" fill="#0369a1"/>
-    <!-- Simple paper plane icon -->
-    <path d="M 70 619 L 94 608 L 88 631 L 80 623 L 90 613 L 76 621 Z" fill="#e0f2fe"/>
-    <text x="124" y="608" fill="#e0f2fe" font-size="15" font-weight="700">Alertas en Telegram (Contact Point de Grafana)</text>
-    <text x="124" y="630" fill="#bae6fd" font-size="12">• Regla 1: Caída de nodo o servicio (up == 0)  |  Regla 2: Uso alto CPU / RAM / Disco</text>
-    <text x="124" y="650" fill="#7dd3fc" font-size="11.5">• Notificación de disparo (FIRING) y aviso automático de recuperación (RESOLVED)</text>
+    <!-- Roma -->
+    <rect x="550" y="315" width="260" height="80" rx="6" fill="#fff7ed" stroke="#d97706" stroke-width="1.8"/>
+    <text x="680" y="340" font-size="14" font-weight="bold" text-anchor="middle">Roma — OPNsense</text>
+    <text x="680" y="360" font-size="12" text-anchor="middle">IP: 172.26.2.214</text>
+    <text x="680" y="379" font-size="11" fill="#555555" text-anchor="middle">os-node-exporter (:9100) / SNMP (:9116)</text>
 
-    <!-- Arrow Grafana -> Telegram -->
-    <line x1="301" y1="504" x2="301" y2="570" stroke="#38bdf8" stroke-width="2.4" marker-end="url(#arrowTg)"/>
-    <rect x="218" y="527" width="166" height="22" rx="11" fill="#0b101b" stroke="#38bdf8" stroke-width="1"/>
-    <text x="301" y="542" fill="#7dd3fc" font-size="11" font-weight="700" text-anchor="middle">Webhook Bot API (HTTPS)</text>
-  </g>
+    <!-- Flechas Prometheus -> Contenedores -->
+    <line x1="310" y1="152" x2="545" y2="152" stroke="#333333" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="425" y="144" font-size="11" fill="#555555" text-anchor="middle">HTTP (:9100, :9117)</text>
 
-  <!-- ==================== RIGHT ZONE: PROXMOX CONTAINERS ==================== -->
-  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, sans-serif">
-    <rect x="734" y="100" width="510" height="566" rx="16" fill="#0f172a" stroke="#64748b" stroke-width="1.8" stroke-dasharray="7 5" filter="url(#shadow)"/>
-    <rect x="754" y="88" width="320" height="26" rx="13" fill="#e57000"/>
-    <text x="914" y="105" fill="#0b101b" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="0.7">
-      INFRAESTRUCTURA PROXMOX · 172.26.2.0/24
-    </text>
+    <line x1="310" y1="162" x2="545" y2="255" stroke="#333333" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="430" y="203" font-size="11" fill="#555555" text-anchor="middle">HTTP (:9100, :9104)</text>
 
-    <!-- CARD 1: HANOI (APACHE2) -->
-    <rect x="760" y="136" width="458" height="152" rx="12" fill="#1b1520" stroke="#ef4444" stroke-width="1.8" filter="url(#shadow)"/>
-    <rect x="760" y="136" width="458" height="34" rx="12" fill="#7f1d1d"/>
-    <rect x="760" y="158" width="458" height="12" fill="#7f1d1d"/>
-    <text x="778" y="158" fill="#fecaca" font-size="14" font-weight="800">Hanói (Vietnam) — Servidor Web Apache2</text>
-    <rect x="1104" y="143" width="102" height="20" rx="10" fill="#450a0a"/>
-    <text x="1155" y="157" fill="#fca5a5" font-size="11.5" font-weight="700" text-anchor="middle">172.26.2.64</text>
-
-    <text x="778" y="191" fill="#f1f5f9" font-size="12" font-weight="600">Contenedor Debian 13 · Apache 2.4 (mod_status)</text>
-    <rect x="778" y="203" width="166" height="26" rx="6" fill="#27202e" stroke="#ef4444" stroke-width="1"/>
-    <text x="861" y="220" fill="#fca5a5" font-size="11.5" font-weight="700" text-anchor="middle">node_exporter :9100</text>
-    <rect x="954" y="203" width="248" height="26" rx="6" fill="#27202e" stroke="#ef4444" stroke-width="1"/>
-    <text x="1078" y="220" fill="#fca5a5" font-size="11.5" font-weight="700" text-anchor="middle">prometheus-apache-exporter :9117</text>
-    <text x="778" y="252" fill="#94a3b8" font-size="11.5">• Métricas: disponibilidad, HTTP status, latencia, req/s, errores</text>
-    <text x="778" y="272" fill="#94a3b8" font-size="11.5">• Prueba controlada: estrés de peticiones HTTP</text>
-
-    <!-- CARD 2: LONDRES (MARIADB) -->
-    <rect x="760" y="314" width="458" height="152" rx="12" fill="#10202b" stroke="#06b6d4" stroke-width="1.8" filter="url(#shadow)"/>
-    <rect x="760" y="314" width="458" height="34" rx="12" fill="#164e63"/>
-    <rect x="760" y="336" width="458" height="12" fill="#164e63"/>
-    <text x="778" y="336" fill="#cffafe" font-size="14" font-weight="800">Londres (Reino Unido) — MariaDB</text>
-    <rect x="1096" y="321" width="110" height="20" rx="10" fill="#083344"/>
-    <text x="1151" y="335" fill="#67e8f9" font-size="11.5" font-weight="700" text-anchor="middle">172.26.2.114</text>
-
-    <text x="778" y="369" fill="#f1f5f9" font-size="12" font-weight="600">Contenedor Debian 13 · MariaDB (:3306) + usuario exporter</text>
-    <rect x="778" y="381" width="166" height="26" rx="6" fill="#122b3a" stroke="#06b6d4" stroke-width="1"/>
-    <text x="861" y="398" fill="#67e8f9" font-size="11.5" font-weight="700" text-anchor="middle">node_exporter :9100</text>
-    <rect x="954" y="381" width="248" height="26" rx="6" fill="#122b3a" stroke="#06b6d4" stroke-width="1"/>
-    <text x="1078" y="398" fill="#67e8f9" font-size="11.5" font-weight="700" text-anchor="middle">prometheus-mysqld-exporter :9104</text>
-    <text x="778" y="430" fill="#94a3b8" font-size="11.5">• Métricas: mysql_up, conexiones activas/abortadas, QPS, uptime</text>
-    <text x="778" y="450" fill="#94a3b8" font-size="11.5">• Prueba controlada: consultas y conexiones simultáneas</text>
-
-    <!-- CARD 3: ROMA (OPNSENSE) -->
-    <rect x="760" y="492" width="458" height="152" rx="12" fill="#211812" stroke="#f97316" stroke-width="1.8" filter="url(#shadow)"/>
-    <rect x="760" y="492" width="458" height="34" rx="12" fill="#7c2d12"/>
-    <rect x="760" y="514" width="458" height="12" fill="#7c2d12"/>
-    <text x="778" y="514" fill="#ffedd5" font-size="14" font-weight="800">Roma (Italia) — Firewall OPNsense</text>
-    <rect x="1096" y="499" width="110" height="20" rx="10" fill="#431407"/>
-    <text x="1151" y="513" fill="#fdba74" font-size="11.5" font-weight="700" text-anchor="middle">172.26.2.214</text>
-
-    <text x="778" y="547" fill="#f1f5f9" font-size="12" font-weight="600">Firewall perimetral · OPNsense (FreeBSD / pf)</text>
-    <rect x="778" y="559" width="204" height="26" rx="6" fill="#2c1d14" stroke="#f97316" stroke-width="1"/>
-    <text x="880" y="576" fill="#fdba74" font-size="11.5" font-weight="700" text-anchor="middle">os-node-exporter :9100</text>
-    <rect x="992" y="559" width="210" height="26" rx="6" fill="#2c1d14" stroke="#f97316" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="1097" y="576" fill="#fed7aa" font-size="11.5" font-weight="600" text-anchor="middle">alt: snmp_exporter :9116</text>
-    <text x="778" y="608" fill="#94a3b8" font-size="11.5">• Métricas: disponibilidad, CPU/RAM, tráfico interfaces, estados pf</text>
-    <text x="778" y="628" fill="#94a3b8" font-size="11.5">• Prueba controlada: generación de tráfico con iperf3</text>
-  </g>
-
-  <!-- ==================== SCRAPE CONNECTIONS (PROMETHEUS -> PROXMOX) ==================== -->
-  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, sans-serif">
-    <!-- Prometheus -> Hanoi -->
-    <path d="M 540 198 C 635 198, 645 212, 756 212" fill="none" stroke="#f97316" stroke-width="2.5" marker-end="url(#arrowProm)"/>
-    <rect x="580" y="176" width="142" height="24" rx="12" fill="#0b101b" stroke="#ef4444" stroke-width="1.2"/>
-    <text x="651" y="192" fill="#fecaca" font-size="11" font-weight="700" text-anchor="middle">Scrape :9100 · :9117</text>
-
-    <!-- Prometheus -> Londres -->
-    <path d="M 540 222 C 638 222, 642 390, 756 390" fill="none" stroke="#f97316" stroke-width="2.5" marker-end="url(#arrowProm)"/>
-    <rect x="580" y="328" width="142" height="24" rx="12" fill="#0b101b" stroke="#06b6d4" stroke-width="1.2"/>
-    <text x="651" y="344" fill="#cffafe" font-size="11" font-weight="700" text-anchor="middle">Scrape :9100 · :9104</text>
-
-    <!-- Prometheus -> Roma -->
-    <path d="M 540 246 C 620 246, 622 568, 756 568" fill="none" stroke="#f97316" stroke-width="2.5" marker-end="url(#arrowProm)"/>
-    <rect x="580" y="486" width="142" height="24" rx="12" fill="#0b101b" stroke="#f97316" stroke-width="1.2"/>
-    <text x="651" y="502" fill="#fed7aa" font-size="11" font-weight="700" text-anchor="middle">Scrape :9100 / :9116</text>
-  </g>
-
-  <!-- ==================== FOOTER LEGEND ==================== -->
-  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, sans-serif">
-    <rect x="36" y="684" width="1208" height="36" rx="10" fill="#0f172a" stroke="#1e293b"/>
-    <line x1="60" y1="702" x2="96" y2="702" stroke="#f97316" stroke-width="2.5" marker-end="url(#arrowProm)"/>
-    <text x="108" y="706" fill="#cbd5e1" font-size="11.5">Recolección Pull (Prometheus Scrape HTTP/SNMP cada 15s)</text>
-
-    <line x1="470" y1="702" x2="506" y2="702" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrowGraf)"/>
-    <text x="518" y="706" fill="#cbd5e1" font-size="11.5">Consultas PromQL (Grafana → Prometheus)</text>
-
-    <line x1="810" y1="702" x2="846" y2="702" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowTg)"/>
-    <text x="858" y="706" fill="#cbd5e1" font-size="11.5">Notificaciones Push (Grafana → Telegram)</text>
+    <line x1="310" y1="172" x2="545" y2="355" stroke="#333333" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <text x="415" y="290" font-size="11" fill="#555555" text-anchor="middle">HTTP (:9100) / SNMP</text>
   </g>
 </svg>

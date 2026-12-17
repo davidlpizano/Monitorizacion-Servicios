@@ -67,11 +67,11 @@ Monitorizacion-Servicios/
 
 ## Equipo
 
-| Integrante | GitHub |
-| :--- | :--- |
-| **David López Pizano** | [`@davidlpizano`](https://github.com/davidlpizano) |
-| **Jose Vizuete González** | [`@eljoviz`](https://github.com/eljoviz) |
-| **Álvaro** | [`@alvaroasir-24`](https://github.com/alvaroasir-24) |
+| Integrante | GitHub | Responsabilidad |
+| :--- | :--- | :--- |
+| **David López Pizano** | [`@davidlpizano`](https://github.com/davidlpizano) | Gestión de GitHub y documentación |
+| **Jose Vizuete González** | [`@eljoviz`](https://github.com/eljoviz) | Servidor central **Sevilla** (Prometheus, Grafana y alertas) |
+| **Álvaro** | [`@alvaroasir-24`](https://github.com/alvaroasir-24) | Contenedores en **Proxmox** (Hanói, Londres y Roma) |
 
 ---
 
