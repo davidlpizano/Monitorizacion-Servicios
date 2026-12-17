@@ -30,7 +30,7 @@ Cada apartado del proyecto está organizado en su propio documento dentro de [`d
 
 ## Arquitectura de infraestructura
 
-![Arquitectura de monitorización — DevOps RC, S.A.](img/arquitectura-infraestructura.svg)
+![Arquitectura de monitorización — DevOps RC, S.A.](img/arquitectura-infraestructura.jpg)
 
 ---
 

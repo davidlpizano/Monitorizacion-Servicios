@@ -29,7 +29,7 @@
 | **`londres`** | Londres (Reino Unido) | Contenedor Proxmox (Debian 13) | `172.26.2.114` | Base de datos **MariaDB** | `node_exporter` (`:9100`), `prometheus-mysqld-exporter` (`:9104`) |
 | **`roma`** | Roma (Italia) | Contenedor Proxmox | `172.26.2.214` | Firewall **OPNsense** | `os-node-exporter` (`:9100`) o `snmp_exporter` (`:9116`) |
 
-![Arquitectura de monitorización — DevOps RC, S.A.](../img/arquitectura-infraestructura.svg)
+![Arquitectura de monitorización — DevOps RC, S.A.](../img/arquitectura-infraestructura.jpg)
 
 ---
 
