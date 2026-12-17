@@ -65,6 +65,16 @@ Monitorizacion-Servicios/
 
 ---
 
+## Equipo
+
+| Integrante | GitHub |
+| :--- | :--- |
+| **David López Pizano** | [`@davidlpizano`](https://github.com/davidlpizano) |
+| **Jose Vizuete González** | [`@eljoviz`](https://github.com/eljoviz) |
+| **Álvaro** | [`@alvaroasir-24`](https://github.com/alvaroasir-24) |
+
+---
+
 ## Licencia
 
 Este proyecto se distribuye bajo la licencia [MIT](LICENSE).

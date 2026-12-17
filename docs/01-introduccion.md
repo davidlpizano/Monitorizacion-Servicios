@@ -12,11 +12,11 @@
 
 ## Integrantes y reparto de responsabilidades
 
-| Integrante | Rol en el proyecto |
-| :--- | :--- |
-| **David López Pizano** (`@davidlpizano`) | Gestión del repositorio en GitHub, estructura del proyecto y documentación técnica |
-| *(Compañero 2 — pendiente de nombre)* | Instalación y configuración del servidor central **Sevilla** (Prometheus, Grafana, Node Exporter, dashboards y alertas) |
-| *(Compañero 3 — pendiente de nombre)* | Despliegue y administración de los contenedores en **Proxmox** (**Hanói**, **Londres** y **Roma**) |
+| Integrante | GitHub | Rol en el proyecto |
+| :--- | :--- | :--- |
+| **David López Pizano** | [`@davidlpizano`](https://github.com/davidlpizano) | Gestión del repositorio en GitHub, estructura del proyecto y documentación técnica |
+| **Jose Vizuete González** | [`@eljoviz`](https://github.com/eljoviz) | Infraestructura y monitorización *(Sevilla / Proxmox)* |
+| **Álvaro** | [`@alvaroasir-24`](https://github.com/alvaroasir-24) | Infraestructura y monitorización *(Sevilla / Proxmox)* |
 
 ---
 
