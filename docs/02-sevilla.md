@@ -36,6 +36,14 @@
 
 ---
 
+## Dashboard en Grafana (`1. Local - Sistema`)
+
+Panel de monitorización del servidor central con estado del nodo (`ACTIVO`), porcentaje de CPU, memoria RAM libre y consumo en bytes (usada vs. disponible), ocupación de disco en `/`, carga media (1m / 5m), tráfico de red en `eno1` (Rx / Tx) y actividad de discos (`nvme0n1`, `sda`, `sdb`):
+
+![Dashboard 1 — Sevilla (Local)](../img/sevilla/dashboard-sevilla.jpeg)
+
+---
+
 ## Prueba de carga (`stress-ng`)
 
 ### 1. Estado inicial

@@ -39,6 +39,14 @@
 
 ---
 
+## Dashboard en Grafana (`2. Hanoi - Servidor Web Apache2`)
+
+Panel de monitorización de Apache2 en `hanoi` (`172.26.2.64`) mostrando estado del servicio (`ACTIVO`), tiempo activo (*uptime*), peticiones por segundo (con pico observado de `273 req/s`), workers ocupados vs. inactivos, ancho de banda saliente (`2.97 MB/s` máx.) y conexiones HTTP por estado:
+
+![Dashboard 2 — Hanói (Servidor Web Apache2)](../img/hanoi/dashboard-hanoi.jpeg)
+
+---
+
 ## Prueba de estrés web
 
 ### 1. Estado inicial

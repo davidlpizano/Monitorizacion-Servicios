@@ -45,6 +45,12 @@ El proyecto contempla **cinco dashboards** organizados de forma modular (exporta
 | **4** | **Roma — OPNsense** | Disponibilidad, CPU, RAM, tráfico de interfaces y estados activos del firewall |
 | **5** | **Resumen Global de Servicios** | Estado `UP/DOWN` (`up`) de los 4 nodos y todos los exporters + métricas clave en una sola pantalla |
 
+### Vista general — Dashboard 5 (`5. Resumen Global de Servicios`)
+
+Estado `ACTIVO` simultáneo de los 4 nodos (`hanoi`, `local`, `londres` y `roma`) junto con los indicadores principales de CPU, RAM, disco, peticiones/s de Apache2, conexiones de MariaDB y tráfico TCP de OPNsense en una sola pantalla:
+
+![Dashboard 5 — Resumen Global de Servicios](../img/global/dashboard-global.jpeg)
+
 ---
 
 > [← Volver al inicio](../README.md) · [Siguiente: 2.- Servidor de Sevilla →](02-sevilla.md)

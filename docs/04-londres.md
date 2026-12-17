@@ -39,6 +39,14 @@
 
 ---
 
+## Dashboard en Grafana (`3. Londres - Base de Datos MariaDB`)
+
+Panel de monitorización de MariaDB en `londres` (`172.26.2.114`) mostrando estado del servicio (`ACTIVO`), tiempo activo (*uptime*), conexiones activas, hilos en ejecución, consultas por segundo (`QPS`, con pico de `7.38 qps`), tráfico de red de MariaDB (recibido vs. enviado) y actividad de hilos:
+
+![Dashboard 3 — Londres (Base de Datos MariaDB)](../img/londres/dashboard-londres.jpeg)
+
+---
+
 ## Prueba de carga concurrente
 
 ### 1. Estado inicial

@@ -34,6 +34,14 @@
 
 ---
 
+## Dashboard en Grafana (`4. Roma - OPNsense (Firewall)`)
+
+Panel de monitorización de OPNsense en `roma` (`172.26.2.214`) mostrando estado del firewall (`ACTIVO`), tiempo activo (*uptime*), paquetes TCP recibidos/s (`23.9 p/s`) y enviados/s (`38.0 p/s`), evolución del tráfico TCP, latencia de scrapeo por colector (`boottime`, `netisr`, `netstat`), hilos NetISR, colectores activos (`6`) y memoria del exportador:
+
+![Dashboard 4 — Roma (OPNsense Firewall)](../img/roma/dashboard-roma.jpeg)
+
+---
+
 ## Prueba de tráfico (`iperf3`)
 
 ### 1. Estado inicial
