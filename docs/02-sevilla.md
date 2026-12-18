@@ -9,7 +9,7 @@
 | Parámetro | Valor |
 | :--- | :--- |
 | **Nodo** | Sevilla (Servidor central local) |
-| **Dirección IP** | *(IP local del servidor central)* |
+| **Dirección IP** | 172.26.18.189 |
 | **Servicios** | Prometheus (`:9090`), Grafana (`:3000`) |
 | **Exporter** | `node_exporter` (`:9100`) |
 | **Dashboard** | Dashboard 1 — Sevilla (Local) |
